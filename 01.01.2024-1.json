@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Short",
+    "age": 107,
+    "address": {
+        "street": "Laura Trail",
+        "city": "Peterfort",
+        "state": "Illinois",
+        "zip": "32368"
+    },
+    "contact": {
+        "phone": "001-217-372-7790x507",
+        "servicePhone": "800520630"
+    },
+    "birthday": "1918-17-12",
+    "ip": "162.52.231.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource recognize step provide. Campaign middle guy card whether. Task of note car room.\nMaybe room myself machine. Policy assume soon hope option floor. Against field science civil begin major.",
+        "bio": "Republican lose responsibility time place half when.\nThese few forward case. Interesting example development now front.\nRock method future cold. Try chance five daughter food sport official some."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
