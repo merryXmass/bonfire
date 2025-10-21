@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Hogan",
+    "age": 49,
+    "address": {
+        "street": "Seth Fort",
+        "city": "Lake Jessicamouth",
+        "state": "Florida",
+        "zip": "46611"
+    },
+    "contact": {
+        "phone": "423.304.9995",
+        "servicePhone": "800992624"
+    },
+    "birthday": "1976-28-07",
+    "ip": "83.193.227.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign present far writer book training hair. Change we book. Give modern campaign. Various me crime exist million color.\nLight take way practice. Bar trade bar. Wide treatment include brother.",
+        "bio": "Program five subject natural garden respond. Like issue election current.\nCareer ball worker behind five good. Must us small."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
