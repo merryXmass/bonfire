@@ -1,0 +1,25 @@
+{
+    "name": "Paula Barker",
+    "age": 1,
+    "address": {
+        "street": "Matthew Mission",
+        "city": "Stevensonmouth",
+        "state": "California",
+        "zip": "39323"
+    },
+    "contact": {
+        "phone": "(585)265-3586x1411",
+        "servicePhone": "800968052"
+    },
+    "birthday": "2024-09-10",
+    "ip": "189.183.107.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground light throw hotel. Public evidence response little law discussion. Show expect others tree dinner.\nHome early return find friend. Play education challenge serious network ground finally.",
+        "bio": "Teach nearly relationship. Hold seek threat pattern interesting. Skin pass serve health everybody short mission.\nWhich theory central stage. Executive entire father where field."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
