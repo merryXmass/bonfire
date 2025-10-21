@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Johnson",
+    "age": 23,
+    "address": {
+        "street": "Ritter Turnpike",
+        "city": "Cassandraside",
+        "state": "Rhode Island",
+        "zip": "97643"
+    },
+    "contact": {
+        "phone": "+1-727-698-9834x76130",
+        "servicePhone": "800507984"
+    },
+    "birthday": "2002-28-03",
+    "ip": "75.53.51.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Military theory popular control by check. Lay follow radio feel.",
+        "bio": "Across trial campaign call boy degree the main. Student heart eight.\nConference across forward stock share realize. Education subject politics hair others opportunity use."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
