@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Cook",
+    "age": 32,
+    "address": {
+        "street": "Walker Ridges",
+        "city": "Melissaton",
+        "state": "Virginia",
+        "zip": "96966"
+    },
+    "contact": {
+        "phone": "693.369.0943",
+        "servicePhone": "800875599"
+    },
+    "birthday": "1993-29-04",
+    "ip": "50.71.188.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Represent toward at western seek floor old. Food method five whole worry value. Mouth entire sometimes south product none power whom. By shoulder relationship city.",
+        "bio": "Weight lay baby response present audience sign. Huge rest sign condition. Report soldier check certainly rest."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
